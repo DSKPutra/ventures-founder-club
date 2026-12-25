@@ -1,13 +1,13 @@
 # Ventures Founder Club
 
-Lingkaran kecil founder venture Indonesia: bertemu, bertukar catatan lapangan, dan membuka pintu yang tepat. Bukan panggung pitching, bukan seminar motivasi.
+Lingkaran tertutup para investor, venture capital, angel investor, family office, dan corporate venture di Indonesia: bertukar deal flow, co-investment, dan catatan portofolio yang jujur. Bukan acara pitching massal, bukan seminar motivasi.
 
 Oleh **Dea Saka Kurnia Putra**.
 
 ## Isi situs
 
-- **Program** — Founder Table, Catatan Lapangan, Buka Pintu, Klinik Venture
-- **Membership** — Founder, Operator, Penasihat; keanggotaan lewat undangan dan rekomendasi
+- **Program** — Investment Table, Catatan Portofolio, Buka Pintu, Klinik Deal
+- **Membership** — Venture Capital, Angel & Family Office, Corporate Venture; keanggotaan lewat undangan dan rekomendasi
 - **Agenda** — ritme bulanan sampai tahunan
 - **Founder** — profil pendiri dan tautan ke PutraTalks
 
