@@ -2,7 +2,7 @@
 
 Lingkaran tertutup para investor, venture capital, angel investor, family office, dan corporate venture di Indonesia: bertukar deal flow, co-investment, dan catatan portofolio yang jujur. Bukan acara pitching massal, bukan seminar motivasi.
 
-Oleh **Dea Saka Kurnia Putra**.
+Dibangun oleh **Dea Saka Kurnia Putra** dan **Muhammad Fauzan**.
 
 ## Isi situs
 
@@ -17,6 +17,6 @@ Situs statis satu file (`index.html`), tanpa build step. Siap di-deploy ke Verce
 
 ## Lisensi
 
-© 2026 Made by Dea Saka Kurnia Putra. All rights reserved.
+© 2026 Made by Dea Saka Kurnia Putra dan Muhammad Fauzan. All rights reserved.
 
 Dilarang menyalin, mendistribusikan, memodifikasi, atau melakukan Reverse Engineering atas situs dan materi ini tanpa izin tertulis.
