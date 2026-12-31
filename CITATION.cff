@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "ventures founder club"
+abstract: "Ventures Founder Club by Dea Saka Kurnia Putra"
+type: software
+authors:
+  - family-names: "Putra"
+    given-names: "Dea Saka Kurnia"
+    alias: "DSKPutra"
+repository-code: "https://github.com/DSKPutra/ventures-founder-club"
+url: "https://github.com/DSKPutra/ventures-founder-club"
